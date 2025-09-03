@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christ Influence Summit - Transforming Lives Through God's Word</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #1a4b8c;
+            --secondary: #c8a951;
+            --accent: #2c6e9b;
+            --light: #f8f9fa;
+            --dark: #343a40;
+            --success: #28a745;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo h1 {
+            font-size: 1.8rem;
+            margin-left: 10px;
+        }
+        
+        .logo-icon {
+            font-size: 2rem;
+            color: var(--secondary);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 1.5rem;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: var(--secondary);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            color: white;
+            padding: 5rem 0;
+            text-align: center;
+            position: relative;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: var(--secondary);
+            color: white;
+            padding: 0.8rem 1.8rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        
+        .btn:hover {
+            background: #d4b44e;
+            transform: translateY(-3px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* Meaning Section */
+        .meaning {
+            padding: 5rem 0;
+            background: white;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--primary);
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .section-title p {
+            color: #666;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .meaning-cards {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+        
+        .meaning-card {
+            flex: 1;
+            min-width: 300px;
+            background: var(--light);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+        
+        .meaning-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .meaning-card-header {
+            background: var(--primary);
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+        }
+        
+        .meaning-card-body {
+            padding: 1.5rem;
+        }
+        
+        .meaning-card-body p {
+            margin-bottom: 1rem;
+        }
+        
+        /* Vision & Mission */
+        .vision-mission {
+            padding: 5rem 0;
+            background: linear-gradient(to right, #f5f5f5, #e9ecef);
+        }
+        
+        .vm-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+        
+        .vm-card {
+            flex: 1;
+            min-width: 300px;
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .vm-card h3 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--secondary);
+        }
+        
+        .scripture {
+            background: #f8f9fa;
+            border-left: 4px solid var(--secondary);
+            padding: 1rem;
+            margin: 1.5rem 0;
+            font-style: italic;
+        }
+        
+        /* Events Section */
+        .events {
+            padding: 5rem 0;
+            background: white;
+        }
+        
+        .events-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .event-card {
+            background: var(--light);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .event-img {
+            height: 200px;
+            background: var(--accent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+        }
+        
+        .event-content {
+            padding: 1.5rem;
+        }
+        
+        .event-content h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 3rem 0 1rem;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-section {
+            flex: 1;
+            min-width: 250px;
+        }
+        
+        .footer-section h3 {
+            margin-bottom: 1.5rem;
+            color: var(--secondary);
+        }
+        
+        .footer-section p {
+            margin-bottom: 1rem;
+        }
+        
+        .social-icons a {
+            color: white;
+            margin-right: 1rem;
+            font-size: 1.5rem;
+            transition: color 0.3s;
+        }
+        
+        .social-icons a:hover {
+            color: var(--secondary);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 1rem;
+            border-top: 1px solid #4a4a4a;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul {
+                margin-top: 1rem;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 0 0.5rem;
+            }
+            
+            .hero h2 {
+                font-size: 2.2rem;
+            }
+            
+            .meaning-cards, .vm-content {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-cross logo-icon"></i>
+                <h1>Christ Influence Summit</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#meaning">Meaning</a></li>
+                    <li><a href="#vision">Vision & Mission</a></li>
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h2>Transforming Lives Through God's Word</h2>
+            <p>Join us for the annual Christ Influence Summit where we explore the power of faith to transform individuals, communities, and nations.</p>
+            <a href="#register" class="btn">Register Now</a>
+        </div>
+    </section>
+
+    <!-- Meaning Section -->
+    <section class="meaning" id="meaning">
+        <div class="container">
+            <div class="section-title">
+                <h2>The Meaning Behind Our Name</h2>
+                <p>Understanding the significance of "Christ Influence Summit"</p>
+            </div>
+            <div class="meaning-cards">
+                <div class="meaning-card">
+                    <div class="meaning-card-header">
+                        <h3>Christ</h3>
+                    </div>
+                    <div class="meaning-card-body">
+                        <p><strong>Meaning:</strong> The Anointed One, Messiah, Savior of the world. The term "Christ" comes from the Greek word "Christos," meaning "anointed one" or "chosen one."</p>
+                        <p>This represents Jesus as the central figure of Christianity, the Son of God who came to redeem humanity.</p>
+                        <p class="scripture">"She will give birth to a son, and you are to give him the name Jesus, because he will save his people from their sins." - Matthew 1:21</p>
+                    </div>
+                </div>
+                <div class="meaning-card">
+                    <div class="meaning-card-header">
+                        <h3>Influence</h3>
+                    </div>
+                    <div class="meaning-card-body">
+                        <p><strong>Meaning:</strong> The capacity to have an effect on the character, development, or behavior of someone or something.</p>
+                        <p>As believers, we are called to be influencers in our world, spreading God's love and truth to impact society positively.</p>
+                        <p class="scripture">"You are the salt of the earth... You are the light of the world." - Matthew 5:13-14</p>
+                    </div>
+                </div>
+                <div class="meaning-card">
+                    <div class="meaning-card-header">
+                        <h3>Summit</h3>
+                    </div>
+                    <div class="meaning-card-body">
+                        <p><strong>Meaning:</strong> The highest point of a hill or mountain; a meeting of high-level leaders.</p>
+                        <p>This represents both our aspiration to reach spiritual heights in Christ and our gathering of believers seeking to maximize their God-given potential.</p>
+                        <p class="scripture">"Come, let us go up to the mountain of the Lord... He will teach us his ways, so that we may walk in his paths." - Isaiah 2:3</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section class="vision-mission" id="vision">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Vision & Mission</h2>
+                <p>Inspired by God's Word to transform lives</p>
+            </div>
+            <div class="vm-content">
+                <div class="vm-card">
+                    <h3>Our Vision</h3>
+                    <p>To raise a generation of believers who manifest the influence of Christ in every sphere of society—spiritually, socially, economically, and politically—transforming nations through the power of the Gospel.</p>
+                    <p class="scripture">"But you will receive power when the Holy Spirit comes on you; and you will be my witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth." - Acts 1:8</p>
+                </div>
+                <div class="vm-card">
+                    <h3>Our Mission</h3>
+                    <p>To equip and empower believers with the Word of God, enabling them to exercise dominion and influence in their respective fields, demonstrating the character and power of Christ in everyday life.</p>
+                    <p class="scripture">"Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, and teaching them to obey everything I have commanded you." - Matthew 28:19-20</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="events" id="events">
+        <div class="container">
+            <div class="section-title">
+                <h2>Upcoming Events</h2>
+                <p>Join us for these life-changing experiences</p>
+            </div>
+            <div class="events-grid">
+                <div class="event-card">
+                    <div class="event-img">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <div class="event-content">
+                        <h3>Annual Summit 2023</h3>
+                        <p><strong>Date:</strong> November 15-18, 2023</p>
+                        <p><strong>Location:</strong> Faith Convention Center</p>
+                        <p>Join us for our flagship event featuring renowned speakers, worship sessions, and networking opportunities.</p>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-img">
+                        <i class="fas fa-hands-praying"></i>
+                    </div>
+                    <div class="event-content">
+                        <h3>Youth Influence Conference</h3>
+                        <p><strong>Date:</strong> December 5-7, 2023</p>
+                        <p><strong>Location:</strong> Online Event</p>
+                        <p>Specially designed for young believers to discover their purpose and influence in Christ.</p>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-img">
+                        <i class="fas fa-church"></i>
+                    </div>
+                    <div class="event-content">
+                        <h3>Leadership Breakfast</h3>
+                        <p><strong>Date:</strong> January 12, 2024</p>
+                        <p><strong>Location:</strong> Grand Hotel Ballroom</p>
+                        <p>A gathering for Christian leaders to network and share strategies for community impact.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Christ Influence Summit</h3>
+                    <p>A gathering of believers committed to exercising godly influence in every sphere of society through the power of the Holy Spirit.</p>
+                    <p>Inspired by Matthew 5:13-16, we are called to be salt and light in our world.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Faith Avenue, Spiritual City</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@christinfluencesummit.org</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <p>Subscribe to our newsletter for updates</p>
+                    <form>
+                        <input type="email" placeholder="Your Email" style="padding: 0.5rem; border-radius: 4px; border: none; width: 70%;">
+                        <button type="submit" style="padding: 0.5rem; background: var(--secondary); color: white; border: none; border-radius: 4px; margin-top: 0.5rem;">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Christ Influence Summit. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for interactive elements
+        document.addEventListener('DOMContentLoaded', function() {
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('nav a').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 70,
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // Simple countdown timer for the next event
+            const nextEventDate = new Date('2023-11-15');
+            const daysElement = document.getElementById('days');
+            
+            function updateCountdown() {
+                const today = new Date();
+                const timeDiff = nextEventDate - today;
+                const daysRemaining = Math.ceil(timeDiff / (1000 * 60 * 60 * 24));
+                
+                if (daysElement) {
+                    daysElement.textContent = daysRemaining > 0 ? daysRemaining : 0;
+                }
+            }
+            
+            // Update countdown on page load and every day
+            updateCountdown();
+            setInterval(updateCountdown, 86400000); // Update every 24 hours
+
+            // Form submission handling
+            const form = document.querySelector('form');
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const email = this.querySelector('input[type="email"]').value;
+                    alert(`Thank you for subscribing with ${email}! You will receive updates about the Christ Influence Summit.`);
+                    this.reset();
+                });
+            }
+        });
+    </script>
+</body>
+</html>
